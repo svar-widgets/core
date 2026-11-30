@@ -6,7 +6,7 @@
 		TPositionNoFit,
 		TooltipResolver,
 		TTooltipContent,
-	} from "../types";
+	} from "../types.js";
 
 	type Props = {
 		at?: TPositionNoFit;
@@ -390,6 +390,7 @@
 		padding: var(--wx-tooltip-padding);
 		font: var(--wx-tooltip-font);
 		color: var(--wx-tooltip-font-color);
+		white-space: pre-line;
 	}
 
 	.wx-tooltip.wx-arrow-top::before,

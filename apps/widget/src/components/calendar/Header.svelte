@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { dateToString, getDuodecade, type ILocale } from "@svar-ui/lib-dom";
 	import { getContext } from "svelte";
-	import type { TCalendarView } from "./helpers";
-	import type { ICoreTerms } from "../../types";
+	import type { TCalendarView } from "./helpers.js";
+	import type { ICoreTerms } from "../../types.js";
 
 	type Props = {
 		date: Date;

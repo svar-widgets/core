@@ -1,7 +1,7 @@
 <script lang="ts">
 	import Checkbox from "./Checkbox.svelte";
 	import { setContext } from "svelte";
-	import type { IOption, TID } from "../types";
+	import type { IOption, TID } from "../types.js";
 
 	type Props = {
 		options?: IOption[];

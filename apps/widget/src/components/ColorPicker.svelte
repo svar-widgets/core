@@ -1,8 +1,8 @@
 <script lang="ts">
 	import Dropdown from "./Dropdown.svelte";
 	import ColorBoard from "./ColorBoard.svelte";
-	import { getInputId } from "./helpers/getInputId";
-	import type { DropdownOptions, TID } from "../types";
+	import { getInputId } from "./helpers/getInputId.js";
+	import type { DropdownOptions, TID } from "../types.js";
 
 	type Props = {
 		value?: string;

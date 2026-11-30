@@ -1,6 +1,6 @@
 {
 	"name": "@svar-ui/svelte-core",
-	"version": "2.6.2",
+	"version": "2.6.3",
 	"description": "SVAR Svelte Core - Svelte UI library of 20+ components and form controls",
 	"keywords": [
 		"component-library",

@@ -44,7 +44,7 @@ export { default as WillowDark } from "./themes/WillowDark.svelte";
 export { default as Locale } from "./Locale.svelte";
 export { locale } from "@svar-ui/lib-dom";
 
-export { popupContainer } from "./components/helpers";
+export { popupContainer } from "./components/helpers.js";
 export { default as SuggestDropdown } from "./components/helpers/SuggestDropdown.svelte";
 
 export { en } from "@svar-ui/core-locales";
@@ -71,5 +71,5 @@ export type {
 	IModalEvent,
 	IHelpers,
 	TPortalMount,
-} from "./types";
+} from "./types.js";
 export type { ILocale, Terms, TPosition } from "@svar-ui/lib-dom";

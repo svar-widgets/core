@@ -6,8 +6,8 @@
 		getPartValue,
 		type TCalendarPart,
 		type TCalendarValue,
-	} from "./helpers";
-	import type { ICoreTerms } from "../../types";
+	} from "./helpers.js";
+	import type { ICoreTerms } from "../../types.js";
 
 	type Props = {
 		value?: TCalendarValue;

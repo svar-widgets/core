@@ -1,7 +1,7 @@
 <script lang="ts" generics="T extends IOption">
-	import { getInputId } from "./helpers/getInputId";
-	import { getOptionText } from "./helpers/options";
-	import type { IOption, TID } from "../types";
+	import { getInputId } from "./helpers/getInputId.js";
+	import { getOptionText } from "./helpers/options.js";
+	import type { IOption, TID } from "../types.js";
 
 	type Props = {
 		value?: TID | null;

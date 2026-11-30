@@ -1,10 +1,10 @@
 <script lang="ts" generics="T extends IOption">
 	import type { Snippet } from "svelte";
 	import List from "./helpers/SuggestDropdown.svelte";
-	import { getOptionText } from "./helpers/options";
-	import type { TKeydown, TNavigate } from "./helpers/listnav";
-	import { getInputId } from "./helpers/getInputId";
-	import type { DropdownOptions, IOption, TID } from "../types";
+	import { getOptionText } from "./helpers/options.js";
+	import type { TKeydown, TNavigate } from "./helpers/listnav.js";
+	import { getInputId } from "./helpers/getInputId.js";
+	import type { DropdownOptions, IOption, TID } from "../types.js";
 
 	type Props = {
 		id?: TID;

@@ -1,12 +1,12 @@
 <script lang="ts" generics="T extends IOption">
 	import { onMount, getContext, tick, type Snippet } from "svelte";
-	import { getListHandlers } from "./listnav";
-	import type { TKeydown, TMove, TNavigate } from "./listnav";
+	import { getListHandlers } from "./listnav.js";
+	import type { TKeydown, TMove, TNavigate } from "./listnav.js";
 	import Dropdown from "../Dropdown.svelte";
-	import { defaultLocale } from "./locale";
+	import { defaultLocale } from "./locale.js";
 	import { setID, type ILocale } from "@svar-ui/lib-dom";
 	import Checkbox from "../Checkbox.svelte";
-	import type { DropdownOptions, IOption, TID } from "../../types";
+	import type { DropdownOptions, IOption, TID } from "../../types.js";
 
 	type Props = DropdownOptions & {
 		items?: T[];

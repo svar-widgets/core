@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Notice from "./Notice.svelte";
-	import type { INotice } from "../types";
+	import type { INotice } from "../types.js";
 
 	type Props = {
 		data?: INotice[];

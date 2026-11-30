@@ -10,7 +10,7 @@
 		IModalEvent,
 		IModalMessage,
 		INotice,
-	} from "../types";
+	} from "../types.js";
 
 	type Props = {
 		children?: Snippet;

@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { getContext } from "svelte";
 	import type { ILocale } from "@svar-ui/lib-dom";
-	import { defaultLocale } from "./helpers/locale";
+	import { defaultLocale } from "./helpers/locale.js";
 
 	type Props = {
 		total?: number;

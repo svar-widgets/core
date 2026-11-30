@@ -3,14 +3,14 @@
 	import type { ILocale } from "@svar-ui/lib-dom";
 	import Header from "./Header.svelte";
 	import Button from "./Button.svelte";
-	import { configs } from "./helpers";
+	import { configs } from "./helpers.js";
 	import type {
 		TCalendarPart,
 		TCalendarValue,
 		TCalendarView,
 		TPanelValue,
-	} from "./helpers";
-	import type { TCalendarButton } from "../../types";
+	} from "./helpers.js";
+	import type { TCalendarButton } from "../../types.js";
 
 	type Props = {
 		value?: TCalendarValue;

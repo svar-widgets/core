@@ -4,7 +4,7 @@
 	import Portal from "./Portal.svelte";
 	import Popup from "./Popup.svelte";
 	import InlineDropdown from "./helpers/InlineDropdown.svelte";
-	import type { DropdownOptions } from "../types";
+	import type { DropdownOptions } from "../types.js";
 
 	type Props = DropdownOptions & {
 		children?: Snippet;

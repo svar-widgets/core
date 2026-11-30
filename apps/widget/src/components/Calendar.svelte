@@ -1,8 +1,8 @@
 <script lang="ts">
 	import Panel from "./calendar/Panel.svelte";
 	import Locale from "../Locale.svelte";
-	import type { TPanelValue } from "./calendar/helpers";
-	import type { TCalendarButton } from "../types";
+	import type { TPanelValue } from "./calendar/helpers.js";
+	import type { TCalendarButton } from "../types.js";
 
 	type Props = {
 		value?: Date | null;

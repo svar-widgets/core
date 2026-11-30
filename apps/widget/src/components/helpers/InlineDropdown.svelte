@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { Snippet } from "svelte";
 	import { clickOutside } from "@svar-ui/lib-dom";
-	import type { DropdownOptions } from "../../types";
+	import type { DropdownOptions } from "../../types.js";
 
 	type Props = Pick<
 		DropdownOptions,

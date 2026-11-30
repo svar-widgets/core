@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { IUser } from "../types";
+	import type { IUser } from "../types.js";
 
 	type Props = {
 		value: IUser | IUser[];

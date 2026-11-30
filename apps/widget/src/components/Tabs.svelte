@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { ITabOption, TID } from "../types";
+	import type { ITabOption, TID } from "../types.js";
 
 	type Props = {
 		options?: ITabOption[];

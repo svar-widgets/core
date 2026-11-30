@@ -1,9 +1,9 @@
 <script lang="ts">
 	import { getContext } from "svelte";
 	import { delegateClick, type ILocale } from "@svar-ui/lib-dom";
-	import { defaultLocale } from "../helpers/locale";
-	import type { ICoreTerms } from "../../types";
-	import type { TCalendarValue } from "./helpers";
+	import { defaultLocale } from "../helpers/locale.js";
+	import type { ICoreTerms } from "../../types.js";
+	import type { TCalendarValue } from "./helpers.js";
 
 	type Props = {
 		value?: TCalendarValue;

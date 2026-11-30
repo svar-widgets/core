@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { fade } from "svelte/transition";
-	import type { INotice } from "../types";
+	import type { INotice } from "../types.js";
 
 	type Props = {
 		notice?: INotice;

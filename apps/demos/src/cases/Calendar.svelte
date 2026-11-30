@@ -4,12 +4,12 @@
 
 	const markLine = (v: Date) =>
 		v >= new Date(2022, 2, 13) && v <= new Date(2022, 2, 19)
-			? "inrange"
+			? "wx-inrange"
 			: "";
 
 	const markLine2 = (v: Date) =>
 		v >= new Date(2022, 2, 8) && v <= new Date(2022, 2, 29)
-			? "inrange"
+			? "wx-inrange"
 			: "";
 </script>
 

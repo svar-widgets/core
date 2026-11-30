@@ -1,6 +1,6 @@
 <script lang="ts" generics="T extends ITabOption">
 	import type { Snippet } from "svelte";
-	import type { ITabOption, TID } from "../types";
+	import type { ITabOption, TID } from "../types.js";
 
 	type Props = {
 		options?: T[];

@@ -38,7 +38,7 @@
 		<Tabs options={tabs} bind:value={active} type="bottom" />
 	</div>
 
-	<h3>onchange</h3>
+	<h3>Change event</h3>
 	<Tabs options={tabs} value={0} {onchange} />
 </div>
 

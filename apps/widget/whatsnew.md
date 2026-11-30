@@ -1,3 +1,10 @@
+## Version 2.6.3
+
+### Fixes
+
+- Line breaks in Tooltip text are not applied
+- Module resolution breaks in strict ESM setups
+
 ## Version 2.6.2
 
 ### Updates

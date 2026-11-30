@@ -1,4 +1,4 @@
-import type { DropdownOptions } from "../../types";
+import type { DropdownOptions } from "../../types.js";
 
 export function toDateDropdown(dropdown?: DropdownOptions) {
 	if (!dropdown) dropdown = {};

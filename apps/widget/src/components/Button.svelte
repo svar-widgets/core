@@ -1,6 +1,6 @@
 <script lang="ts">
 	import type { Snippet } from "svelte";
-	import type { TButtonType } from "../types";
+	import type { TButtonType } from "../types.js";
 
 	type Props = {
 		type?: TButtonType;

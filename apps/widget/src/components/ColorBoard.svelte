@@ -4,10 +4,10 @@
 	import Button from "./Button.svelte";
 
 	//helpers
-	import { sliderMove } from "./helpers/sliderMove";
-	import colorTransformator from "./helpers/colorTransformator";
-	import { parseColor } from "./helpers/colorValidation";
-	import { defaultLocale } from "./helpers/locale";
+	import { sliderMove } from "./helpers/sliderMove.js";
+	import colorTransformator from "./helpers/colorTransformator.js";
+	import { parseColor } from "./helpers/colorValidation.js";
+	import { defaultLocale } from "./helpers/locale.js";
 
 	type Props = {
 		value?: string;

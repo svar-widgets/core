@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { onMount, getContext, onDestroy, type Snippet } from "svelte";
 	import { env } from "@svar-ui/lib-dom";
-	import type { TPortalMount } from "../types";
+	import type { TPortalMount } from "../types.js";
 
 	type Props = {
 		theme?: string;

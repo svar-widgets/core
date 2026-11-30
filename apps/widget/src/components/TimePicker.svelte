@@ -7,15 +7,15 @@
 
 	import { getContext } from "svelte";
 	import { dateToString, type ILocale } from "@svar-ui/lib-dom";
-	import { defaultLocale } from "./helpers/locale";
-	import { getInputId } from "./helpers/getInputId";
-	import { toDateDropdown } from "./helpers/dropdown";
+	import { defaultLocale } from "./helpers/locale.js";
+	import { getInputId } from "./helpers/getInputId.js";
+	import { toDateDropdown } from "./helpers/dropdown.js";
 	import type {
 		DropdownOptions,
 		ICoreTerms,
 		TDateFormat,
 		TID,
-	} from "../types";
+	} from "../types.js";
 
 	type Props = {
 		value?: Date | null;

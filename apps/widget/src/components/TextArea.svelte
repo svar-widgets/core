@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { getInputId } from "./helpers/getInputId";
-	import type { TID } from "../types";
+	import { getInputId } from "./helpers/getInputId.js";
+	import type { TID } from "../types.js";
 
 	type Props = {
 		value?: string;

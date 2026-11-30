@@ -1,7 +1,7 @@
 <script lang="ts">
 	import Dropdown from "./Dropdown.svelte";
-	import { getInputId } from "./helpers/getInputId";
-	import type { DropdownOptions, TID } from "../types";
+	import { getInputId } from "./helpers/getInputId.js";
+	import type { DropdownOptions, TID } from "../types.js";
 
 	const defaultColors = [
 		"#00a037",

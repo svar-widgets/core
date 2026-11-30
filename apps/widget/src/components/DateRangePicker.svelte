@@ -5,8 +5,8 @@
 	import Text from "./Text.svelte";
 	import Dropdown from "./Dropdown.svelte";
 	import RangeCalendar from "./RangeCalendar.svelte";
-	import { defaultLocale } from "./helpers/locale";
-	import { toDateDropdown } from "./helpers/dropdown";
+	import { defaultLocale } from "./helpers/locale.js";
+	import { toDateDropdown } from "./helpers/dropdown.js";
 	import type {
 		DropdownOptions,
 		ICoreTerms,
@@ -14,7 +14,7 @@
 		TCalendarButton,
 		TDateFormat,
 		TID,
-	} from "../types";
+	} from "../types.js";
 
 	type Props = {
 		value?: IDateRange | null;

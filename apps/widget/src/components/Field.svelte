@@ -2,7 +2,7 @@
 	import type { Snippet } from "svelte";
 	import { uid } from "@svar-ui/lib-dom";
 	import { setContext } from "svelte";
-	import type { TID } from "../types";
+	import type { TID } from "../types.js";
 
 	type Props = {
 		label?: string;

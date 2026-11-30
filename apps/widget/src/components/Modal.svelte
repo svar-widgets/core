@@ -3,8 +3,8 @@
 	import type { ILocale } from "@svar-ui/lib-dom";
 	import { fade } from "svelte/transition";
 	import Button from "./Button.svelte";
-	import { defaultLocale } from "./helpers/locale";
-	import type { IModalEvent } from "../types";
+	import { defaultLocale } from "./helpers/locale.js";
+	import type { IModalEvent } from "../types.js";
 
 	type Props = {
 		title?: string;

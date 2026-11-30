@@ -1,5 +1,5 @@
 import { locateID } from "@svar-ui/lib-dom";
-import type { IOption } from "../../types";
+import type { IOption } from "../../types.js";
 
 export type TNavigate = (dir: number | null, ev?: KeyboardEvent) => void;
 export type TKeydown = (ev: KeyboardEvent, position?: number) => void;

@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { Snippet } from "svelte";
 	import Button from "./Button.svelte";
-	import type { TButtonType } from "../types";
+	import type { TButtonType } from "../types.js";
 
 	type Props = {
 		value?: boolean;
